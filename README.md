@@ -21,6 +21,31 @@ Zero-dependency stdio JSON-RPC 2.0 MCP server for B2B SaaS engineering teams and
 }
 ```
 
+## Run in CI + Live Badge
+
+Use the matching [signetroom-cli GitHub Action](https://github.com/karimdjermoun-svg/signetroom-cli) to gate CI, and this MCP server (`npx -y signetroom-mcp`) to run the same checks from Cursor, Claude Code, or Windsurf:
+
+```yaml
+name: SignetRoom Cryptographic Posture Check
+on: [push, pull_request]
+jobs:
+  signetroom:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: karimdjermoun-svg/signetroom-cli@v0.1.0
+        with:
+          domain: acme.com
+          min-score: "80"
+```
+
+Show a live badge in your README (the image shows the latest stored result for that target, or 'Check Score' if none is stored yet):
+
+```markdown
+[![SignetRoom trust posture rating](https://signetroom.com/badge/signetroom.svg?size=micro)](https://signetroom.com/t/signetroom)
+```
+
+Create your own badge at [signetroom.com/badges](https://signetroom.com/badges). SignetRoom is a technical posture check, not an AICPA/ISO auditor, not legal counsel, and not SOC 2 or ISO 27001 certification (see disclaimer above).
+
 ## Live Research & Free Browser Tools
 
 - **2026 Primary Research:** [B2B SaaS Trust Center Index](https://signetroom.com/benchmarks/b2b-trust-center-index) — Across 75 B2B SaaS vendors, **62.7%** operate a public Trust Center and **69.3%** publish an RFC 9116 `/.well-known/security.txt` file.
