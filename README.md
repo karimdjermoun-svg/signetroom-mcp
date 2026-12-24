@@ -1,5 +1,7 @@
 # signetroom-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-karimdjermoun-svg-signetroom-mcp-0c4a71b2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-karimdjermoun-svg-signetroom-mcp-0c4a71b2)
+
 <!-- live-badge-marketplace-mesh -->
 [![SignetRoom Live Trust Badge](https://signetroom.com/badge/signetroom.com.svg)](https://signetroom.com/badges) [![GitHub Marketplace](https://img.shields.io/badge/GitHub%20Marketplace-SignetRoom%20Crypto%20Posture%20Action-2088FF?logo=githubactions&logoColor=white)](https://github.com/marketplace/actions/signetroom-cryptographic-posture-check)
 
