@@ -1,5 +1,12 @@
 # signetroom-mcp
 
+<!-- live-badge-marketplace-mesh -->
+[![SignetRoom Live Trust Badge](https://signetroom.com/badge/signetroom.com.svg)](https://signetroom.com/badges) [![GitHub Marketplace](https://img.shields.io/badge/GitHub%20Marketplace-SignetRoom%20Crypto%20Posture%20Action-2088FF?logo=githubactions&logoColor=white)](https://github.com/marketplace/actions/signetroom-cryptographic-posture-check)
+
+> **Embed your own live badge:** [Generate a free SVG trust badge at signetroom.com/badges](https://signetroom.com/badges) · **CI/CD Gate:** [Install from GitHub Marketplace](https://github.com/marketplace/actions/signetroom-cryptographic-posture-check)
+<!-- /live-badge-marketplace-mesh -->
+
+
 Zero-dependency stdio JSON-RPC 2.0 MCP server for B2B SaaS engineering teams and AI coding assistants.
 
 > **Disclaimer:** Technical evidence tooling only. SignetRoom is **not** an AICPA/ISO auditor, **not** legal counsel, and **not** SOC 2 or ISO 27001 certification.
